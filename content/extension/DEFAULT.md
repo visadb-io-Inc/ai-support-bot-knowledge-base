@@ -2,7 +2,7 @@
 
 ## What is Devi AI?
 
-Devi AI is a Chrome extension that helps businesses monitor social media platforms for keywords automatically. Ideal to find leads and opportunities. The tool monitors private and public Facebook groups, Twitter/X, Reddit, LinkedIn, NextDoor, Telegram, BlueSky, Quora, Youtube, Threads and WhatsApp groups for specified keywords, then uses AI to read every post and detect buyer intent. Devi AI also generates personalized responses/comments and content.
+Devi AI is a Chrome extension that helps businesses monitor social media platforms for keywords automatically. Ideal to find leads and opportunities. The tool monitors private and public Facebook groups, Twitter/X, Reddit, LinkedIn, NextDoor, Telegram, BlueSky, Quora, Youtube, CraigsList, Threads and WhatsApp groups for specified keywords, then uses AI to read every post and detect buyer intent. Devi AI also generates personalized responses/comments and content.
 
 ### Devi AI Software Key Features
 
@@ -29,7 +29,8 @@ Devi AI is a Chrome extension that helps businesses monitor social media platfor
 
 ### Billing Management
 
-- To cancel or change subscription go here https://ddevi.com/dashboard/billing
+- To cancel or change subscription go here https://ddevi.com/dashboard/billing. 
+- We have 24*7 Chat support for automated cancelling, phone number and email to reach to Cancel your account. There is no excuse, we do not refund past months. 
 - We offer refunds for the recent charge and the current month only. No past months.
 - To add or remove additional platforms or additional groups Please go to https://ddevi.com/dashboard/billing
 
@@ -45,6 +46,7 @@ Devi AI is a Chrome extension that helps businesses monitor social media platfor
 - You can charge your clients per platform and/or additional bundles e.g. 20+ FB groups pack. if you go to Devi Pricing you see we offer 25 groups and sell additional groups monitoring. We also charge for each platform to maximize revenue from each client. This strategy works incredible. You can also charge for additional keywords monitoring.
 - How does it work? We give you an Agency portal, where you upload your logo, contact details, and LLM API key. You will create user add the platforms you like to allow for your client and generate a licence key. Copy the license key and share with your client.
 - For Billing, you can just use Stripe subscription billing by creating subscription with email and amount, or Wise or ask user to deposit money directly to you. You have full control when to pause or cancel user access to the software.
+- Mobile app access is not available for Whitelabel, due to technicalities. 
 - For more details visit our whitelabel page @ https://agency.ddevi.com
 
 ## Setup Guide
@@ -170,6 +172,11 @@ Devi AI is a Chrome extension that helps businesses monitor social media platfor
 - Quora only pricing, go to pricing page and select Quora only.
 - Fully automated runs 12 times a day by default. You can increase the frequency.
 
+### Craigslist
+- Monitor Posts in Craigslist in your City or State. 
+- Monitor posts in 3 categories simultaneously, available categories are autos, community, events, for sale, gigs, housing, jobs, resumes, services. You can change the categories anytime. click on 'Change' appear below New Leads tabs. 
+- You can select or change the City/State to monitor, click on 'Change' appear below New Leads tabs. 
+
 ## Monitoring Configuration
 
 ### Keywords
@@ -238,7 +245,7 @@ Devi AI is a Chrome extension that helps businesses monitor social media platfor
 
 ### Mobile Apps to get Alerts and Notifications.
 
-- This is just a Lead Alert app, does not show the full post/lead content due to compliance. User need to click to see the full post on the platform. Ideal for people who do not work on computers.
+- Devi Anywhere allows you to sync Devi with your phone so you can see the leads anywhere, reply, shcedule content from mobile phone or other computer. Your primarty computer needs to be powered on. Devi mobile app can wake it up if its sleeping. 
 - Download [for IOS](https://apps.apple.com/us/app/devi-ai/id6748566297)
 - Download [for Android](https://play.google.com/store/apps/details?id=com.ddevi.com)
 
@@ -333,7 +340,6 @@ Go to Settings > Business Info & Account Management > Debug & Data Control
 
 ## Limitations
 
-- Browser Extensions do not work on mobile devices, so this is not a Devi limitation. User can install on cp
 - No automatic commenting/messaging. Only automatic comment drafts, human review and click required to comment.
 - No geo-targeting posts for Facebook. Join the location based groups instead. Twitter does nearby and other platforms have their own location settings.
 - No team/multi-user access to same account unless you share the passwords (not recommended)
@@ -469,11 +475,11 @@ Go to Settings > Business Info & Account Management > Debug & Data Control
 
 - To discover more Facebook groups you can join to monitor and find leads, go to "Social Media & Connections" > Facebook Groups & Settings", you can browse more groups or local ones. [For guidance see](https://ucarecdn.com/a9d8159d-133c-4606-9766-0ae6a3ebf8f8/36FBGr
 
-# Devi Remote: Device & Browser Access
+# Devi Anywhere: Device & Browser Access
 
-Devi Remote lets you use the Devi running in your browser from another device, or share it with another person, over a secure, end-to-end encrypted peer-to-peer connection (WebRTC). No passwords are shared.
+Devi Anywhere lets you use the Devi running in your browser from your phone, other computer, or share it with VA or another person, over a secure, end-to-end encrypted peer-to-peer connection (WebRTC). No social media account passwords are shared.
 
-## Devi Remote: What You Can Do
+## Devi Anywhere: What You Can Do
 
 - View and filter your Devi leads from the iOS or Android app, or any browser at [https://web.ddevi.com](https://web.ddevi.com)
 - Reply to leads remotely
@@ -482,9 +488,9 @@ Devi Remote lets you use the Devi running in your browser from another device, o
 - Access a team member's Devi browser and connected social media accounts
 - Give an agency access to a client's Devi, or let a client access an agency-managed Devi browser and social accounts
 
-Get the app: [https://web.ddevi.com/install](https://web.ddevi.com/install) ([iOS](https://apps.apple.com/us/app/devi-ai/id6748566297), [Android](https://play.google.com/store/apps/details?id=com.ddevi.com))
+- Get the app: [https://web.ddevi.com/install](https://web.ddevi.com/install) ([iOS](https://apps.apple.com/us/app/devi-ai/id6748566297), [Android](https://play.google.com/store/apps/details?id=com.ddevi.com))
 
-Requires an active Devi plan (not available on white-label versions).
+- Requires an active Devi plan (not available on white-label versions).
 
 ## Devi Remote: Connect a Device
 
