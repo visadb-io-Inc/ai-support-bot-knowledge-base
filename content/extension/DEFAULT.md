@@ -6,7 +6,7 @@ Devi AI is a Chrome extension that helps businesses monitor social media platfor
 
 ### Devi AI Software Key Features
 
-- **Social Media Monitoring**: Track keywords across multiple platforms fully automated. Posts and Comments monitoring possible. 
+- **Social Media Monitoring**: Track keywords across multiple platforms fully automated. Posts and Comments monitoring possible.
 - **AI Lead Detection**: ChatGPT analyzes each post for intent and purpose
 - **AI Content Creation**: AI generates posts, visual content, and draft comments and responses
 - **Post Scheduling**: Schedule content across connected social media accounts
@@ -20,14 +20,14 @@ Devi AI is a Chrome extension that helps businesses monitor social media platfor
 
 - Geo Based pricing depending on a country, best to check the pricing page from your location.
 - Facebook monitoring: $49/month for 25 groups (For US & UK, cheaper for others)
-- Additional 10 groups pack: $10-$20/month. Depending on the country. They can add it in the Billing area. 
+- Additional 10 groups pack: $10-$20/month. Depending on the country. They can add it in the Billing area.
 - Yearly plans Discounts: Get 2 months free on yearly plans.
 - One subscription is for One business only. If you are an agency get our wholesale pricing offer.
 - Additional platforms (LinkedIn, Twitter, Reddit, etc.): Extra cost shown on pricing page. User can add or remove in the Billing Page
 - We offer special discounts, talk to our team.
 - **Free Trial**: We offer $1 for 10 days trial with full access to features and AI capabalities.
 
-### Billing Management 
+### Billing Management
 
 - To cancel or change subscription go here https://ddevi.com/dashboard/billing
 - We offer refunds for the recent charge and the current month only. No past months.
@@ -36,16 +36,16 @@ Devi AI is a Chrome extension that helps businesses monitor social media platfor
 ### Team Plans
 
 - You can buy subscription for your Team members: https://ddevi.com/dashboard/team
-- Social media posts across teams are not shared as all data is stored in local browser storage, due to compliance of social media platforms. Team plan is for billing purposes only. 
+- Social media posts across teams are not shared as all data is stored in local browser storage, due to compliance of social media platforms. Team plan is for billing purposes only.
 - Tutorial: https://www.youtube.com/watch?v=2YziC_ySFuQ
 
 ## New White label Offer Agencies
-- Offer Devi under your own brand and pricing with white Label. You pay buy licenses from 20-50. Means you can sell to 20-50 clients and unlimited platforms. You can approaximately earn 3000-5000$/m passive income. If you do agressive ads then you can earn 10K/month passively. It is a software which runs automatically and no work is required from you or your clients. 
-- You can charge your clients per platform and/or additional bundles e.g. 20+ FB groups pack. if you go to Devi Pricing you see we offer 25 groups and sell additional groups monitoring. We also charge for each platform to maximize revenue from each client. This strategy works incredible. You can also charge for additional keywords monitoring. 
+
+- Offer Devi under your own brand and pricing with white Label. You pay buy licenses from 20-50. Means you can sell to 20-50 clients and unlimited platforms. You can approaximately earn 3000-5000$/m passive income. If you do agressive ads then you can earn 10K/month passively. It is a software which runs automatically and no work is required from you or your clients.
+- You can charge your clients per platform and/or additional bundles e.g. 20+ FB groups pack. if you go to Devi Pricing you see we offer 25 groups and sell additional groups monitoring. We also charge for each platform to maximize revenue from each client. This strategy works incredible. You can also charge for additional keywords monitoring.
 - How does it work? We give you an Agency portal, where you upload your logo, contact details, and LLM API key. You will create user add the platforms you like to allow for your client and generate a licence key. Copy the license key and share with your client.
 - For Billing, you can just use Stripe subscription billing by creating subscription with email and amount, or Wise or ask user to deposit money directly to you. You have full control when to pause or cancel user access to the software.
-- For more details visit our whitelabel page  @ https://agency.ddevi.com 
-  
+- For more details visit our whitelabel page @ https://agency.ddevi.com
 
 ## Setup Guide
 
@@ -53,7 +53,7 @@ Devi AI is a Chrome extension that helps businesses monitor social media platfor
 
 1. Visit https://ddevi.com and create account
 2. Install Chrome extension: https://chromewebstore.google.com/detail/devi/obofmdbkmindkbmdjkfdmehmddjfnhad
-3. Connect existing logged in session of Social accounts to Devi. 
+3. Connect existing logged in session of Social accounts to Devi.
 4. Add keywords (ideal 5-8 keywords, mix of single word and 2-worded keywords)
 5. Select groups/platforms to monitor
 6. Start getting leads. (give atleast 24 hours)
@@ -66,27 +66,25 @@ Devi AI is a Chrome extension that helps businesses monitor social media platfor
 - Enter email → receive magic link → click to login
 - Check spam folder for login access email
 
-
 ## Platform-Specific Features
 
 ### Facebook
 
 - Monitors public and private groups (must be member, no need to be an admin)
-- Up to 25 groups with basic subscription. Additional groups $20 for each 10 groups pack. Cheaper depending on the country. Go to billing page to find out. 
+- Up to 25 groups with basic subscription. Additional groups $20 for each 10 groups pack. Cheaper depending on the country. Go to billing page to find out.
 - Scan interval available 30 minutes to 8 hours. Recommended 2+ hours
-- Monitor comments on Selected Post only (30 limit). Go to Facebook Tab, Click 'Track Comments'. Button appear when you hover on a desired post. 
+- Monitor comments on Selected Post only (30 limit). Go to Facebook Tab, Click 'Track Comments'. Button appear when you hover on a desired post.
 - AI Lead Detection: ChatGPT analyzes each post for intent and purpose
-- AI Responses: AI will write a personalize comment/response. No Auto commenting. Human click is required to send. 
+- AI Responses: AI will write a personalize comment/response. No Auto commenting. Human click is required to send.
 - AI Content Creation: AI generates posts, visual content, and News Headlines
 - Post Scheduling: Schedule content across connected social media accounts
 - All Language supported: All languages are supported in keyword tracking, Ai Responses and content generatio
-
 
 ### LinkedIn
 
 - Monitors posts from within and outside network (up to 3+ degree connections)
 - Company pages and personal profiles (including Top Voices)
-- Monitor comments on Selected Post only (30 limit). Go to LinkedIn Tab, Click 'Track Comments'. Button appear when you hover on a desired post. 
+- Monitor comments on Selected Post only (30 limit). Go to LinkedIn Tab, Click 'Track Comments'. Button appear when you hover on a desired post.
 - AI generated responses from within Devi
 - Faster scan intervals possible (30+ minutes).
 - Scrap more posts by changing the settings. Ideal to use default settings.
@@ -98,44 +96,39 @@ Devi AI is a Chrome extension that helps businesses monitor social media platfor
 ### YouTube
 
 - Monitors videos & shorts within last 30 days first time, then latest every 2 last two hours.
-- You can monitor comments on selected videos / Shorts as well. Track Comments on 30 videos or shorts. 
+- You can monitor comments on selected videos / Shorts as well. Track Comments on 30 videos or shorts.
 - Whatever profile you are Logged in with, Devi will use that to search videos and shorts. You can check by going to Youtube.com
 - Faster scan intervals possible (30+ minutes).
 - For YouTube only pricing visit https://ddevi.com/pricing page and select Youtube.
 - WebHook Data export is supported.
-
 
 ### Twitter/X
 
 - Location options: Scan posts "Near Me" or "Global"
 - Faster scan intervals possible (30+ minutes)
 - Detect posts by influencers for your keywords
-- Monitor comments on Selected Post only (30 limit). Go to X Tab, Click 'Track Comments'. Button appear when you hover on a desired post. 
-- AI generated responses from within Devi. No auto DMs to protect your account. 
+- Monitor comments on Selected Post only (30 limit). Go to X Tab, Click 'Track Comments'. Button appear when you hover on a desired post.
+- AI generated responses from within Devi. No auto DMs to protect your account.
 - For X/Twitter only pricing visit https://ddevi.com/pricing page and select Twitter/X
 - Webhook data export is supported
-- Fully automated runs 12 times a day by default. You can increase the frequency. 
-
-
+- Fully automated runs 12 times a day by default. You can increase the frequency.
 
 ### Reddit
 
 - Monitor global posts or choose specific subreddits (up to 15). Additional subreddits for extra cost
 - Must join subreddit before monitoring
-- Monitor comments on Selected Post only ((30 limit)). Go to Reddit Tab, Click 'Track Comments'. Button appear when you hover on a desired post. 
+- Monitor comments on Selected Post only ((30 limit)). Go to Reddit Tab, Click 'Track Comments'. Button appear when you hover on a desired post.
 - Monitors post titles & description if available, click to view the content available on devi
-- AI generated responses from within Devi. No auto dms to protect your account. 
+- AI generated responses from within Devi. No auto dms to protect your account.
 - For Reddit only pricing visit https://ddevi.com/pricing page and select Reddit.
-- Fully automated runs 12 times a day by default. You can increase the frequency. 
-
+- Fully automated runs 12 times a day by default. You can increase the frequency.
 
 ### NextDoor
 
 - Uses your NextDoor account location settings
 - Monitors local area posts
 - For Nextdoor only pricing visit https://ddevi.com/pricing page and select NextDoor.
-- Fully automated runs 12 times a day by default. You can increase the frequency. 
-
+- Fully automated runs 12 times a day by default. You can increase the frequency.
 
 ### WhatsApp
 
@@ -144,25 +137,22 @@ Devi AI is a Chrome extension that helps businesses monitor social media platfor
 - One account connection at a time
 - Allow to monitor 15 groups. Add additional groups for extra cost.
 - For whatsApp only pricing visit https://ddevi.com/pricing page and select WhatsApp.
-- Fully automated runs 12 times a day by default. You can increase the frequency. 
-
+- Fully automated runs 12 times a day by default. You can increase the frequency.
 
 ### Telegram
 
 - Monitor groups & Channels for keywords.
 - Must be a member
-- Allow 15 groups to monitor. Add extra for additional cost. 
+- Allow 15 groups to monitor. Add extra for additional cost.
 - One account connection at a time
-- Fully automated runs 12 times a day by default. You can increase the frequency. 
-
+- Fully automated runs 12 times a day by default. You can increase the frequency.
 
 ### BlueSky
 
 - Monitor Feeds and Posts for keywords
 - Must be a member
 - One account connection at a time
-- Fully automated runs 12 times a day by default. You can increase the frequency. 
-
+- Fully automated runs 12 times a day by default. You can increase the frequency.
 
 ### Threads
 
@@ -171,38 +161,37 @@ Devi AI is a Chrome extension that helps businesses monitor social media platfor
 - Fully automated runs 12 times a day by default. You can increase the frequency.
 
 ### Quora
+
 - Monitor Quoira posts for keywords
 - Monitor Quora Questions for keywords
-- Monitor comments on Selected Post only (30 limit). Go to Quora Tab, Click 'Track Comments'. Button appear when you hover on a desired post. 
+- Monitor comments on Selected Post only (30 limit). Go to Quora Tab, Click 'Track Comments'. Button appear when you hover on a desired post.
 - No we do not monitor comments, answers only Questions and Posts.
 - There is no location filter Quora offers, so we search recent global posts and questions for your keywords and store them for you with links so you can engage.
 - Quora only pricing, go to pricing page and select Quora only.
-- Fully automated runs 12 times a day by default. You can increase the frequency. 
-
-
+- Fully automated runs 12 times a day by default. You can increase the frequency.
 
 ## Monitoring Configuration
 
 ### Keywords
 
-- Add only 5-8 keywords for best quality detection. Upto 20 keyword supported, if you need more contact us with a reason. 
+- Add only 5-8 keywords for best quality detection. Upto 20 keyword supported, if you need more contact us with a reason.
 - Supports 3-word phrases maximum
 - each keyword must be 3 or more characters
 - **Optimization Tips**:
   - Use variations (e.g., "senior developer", "senior", "developer")
   - Include singular/plural forms
   - Mix of single and 2-worded keywords. No sentences.
-  - Dont add 'need', 'looking' as AI automatically find those in buyers intent. 
+  - Dont add 'need', 'looking' as AI automatically find those in buyers intent.
   - Add industry jargon and common misspellings
   - Regular review and updates
   - Keyword Optimization Video: https://youtu.be/bFX9FpssXkY
   - By default we do exact match of the keyword(s) or phrase, however, user can turn this on and use contains so if a word match their keyword it will also show.
 
 ### Posts & Comments Monitoring
+
 - Devi automatically Monitor all posts on all platform for your keywords however, To track Comment, simply click on 'Tracking Comments' button appear when you hover on any post found by Devi. Devi will monitor all the comments on ths post for your keywords and show you under 'Comments' tab next to/after 'New Leads', 'Seen Leads' tab.
 
-- You can track comments for 30-posts at one giving time, this is due to limitation of social media platforms. Deselect the existing comment tracking on any post. You can see the list of currently comment tracking post by click on 'Track Comment 30/30' appear next to AI filters e.g. 'Buy Intent' Spam' as such. 
-
+- You can track comments for 30-posts at one giving time, this is due to limitation of social media platforms. Deselect the existing comment tracking on any post. You can see the list of currently comment tracking post by click on 'Track Comment 30/30' appear next to AI filters e.g. 'Buy Intent' Spam' as such.
 
 ### Scanning Settings
 
@@ -228,13 +217,13 @@ Devi AI is a Chrome extension that helps businesses monitor social media platfor
 ### AI Response Generation
 
 - AI generates ideal personalized responses
-- Use custom Custom Prompts to set the tone, style of responses. Hover on any Post. 'Comment' Button will appear. click on it. See at the bottom 'PROMPTS' > then Click on 'Reply Prompts'. Make sure you follow the instructions mentioned there. 
+- Use custom Custom Prompts to set the tone, style of responses. Hover on any Post. 'Comment' Button will appear. click on it. See at the bottom 'PROMPTS' > then Click on 'Reply Prompts'. Make sure you follow the instructions mentioned there.
 - Manual approval required before publishing comments.
 
 ### ChatGPT AI Leads Filter
 
 - Every posts is read by ChatGPT which Categorizes leads by intent such as buying intent, information, complains, spam.
-- Custom filters can be setup for ChatGPT to read and categorize. You can here to add more filters and edit the prompts of current filter. You can click on 'AI Settings' middle right of the screen or click here for direct link chrome-extension://obofmdbkmindkbmdjkfdmehmddjfnhad/index.html?path=settings/ai-lead-filter. 
+- Custom filters can be setup for ChatGPT to read and categorize. You can here to add more filters and edit the prompts of current filter. You can click on 'AI Settings' middle right of the screen or click here for direct link chrome-extension://obofmdbkmindkbmdjkfdmehmddjfnhad/index.html?path=settings/ai-lead-filter.
 
 ## Notifications & Alerts
 
@@ -247,8 +236,9 @@ Devi AI is a Chrome extension that helps businesses monitor social media platfor
 - No SMS or Slack notifications available by default but Zapier Webhook can be used to achieve this.
 - Get notifivation on the go via mobile app availble in ios and android [download here] (https://ddevi.com/app)
 
-### Mobile Apps to get Alerts and Notifications. 
-- This is just a Lead Alert app, does not show the full post/lead content due to compliance. User need to click to see the full post on the platform. Ideal for people who do not work on computers. 
+### Mobile Apps to get Alerts and Notifications.
+
+- This is just a Lead Alert app, does not show the full post/lead content due to compliance. User need to click to see the full post on the platform. Ideal for people who do not work on computers.
 - Download [for IOS](https://apps.apple.com/us/app/devi-ai/id6748566297)
 - Download [for Android](https://play.google.com/store/apps/details?id=com.ddevi.com)
 
@@ -267,18 +257,18 @@ Devi AI is a Chrome extension that helps businesses monitor social media platfor
 ### Data Export
 
 - Option 1: You can export\impor all your data (social media posts) by going to this link chrome-extension://obofmdbkmindkbmdjkfdmehmddjfnhad/index.html?path=settings/data
-- Option 2: No direct API but Zapier API can be used to export and process data as you like systemetically. 
+- Option 2: No direct API but Zapier API can be used to export and process data as you like systemetically.
 - Webhook support for real-time export
 - Zapier integration available
-- We do not allow to resell the data or use our tool to resell leads. 
+- We do not allow to resell the data or use our tool to resell leads.
 - **Setup Video**: https://www.youtube.com/watch?v=JZm-Odn4T8k
 
 ### Data & Account delete
-- Uninstall the Devi Browser Extension. It will remove all your data and social media connections for ever. We dont store any social media data on our server. 
+
+- Uninstall the Devi Browser Extension. It will remove all your data and social media connections for ever. We dont store any social media data on our server.
 - Once you cancel your subscription we will also remove your billing account and details.
 
-  
-## Troubleshooting Common Issues 
+## Troubleshooting Common Issues
 
 ### No Leads Found
 
@@ -288,17 +278,17 @@ Devi AI is a Chrome extension that helps businesses monitor social media platfor
 4. Confirm appropriate scan interval
 5. Give atleast 72 hours of monitoring
 
-### Connection Issues 
+### Connection Issues
 
 1. Update browser
 2. Log out/in to social media accounts
 3. Reconnect accounts to Devi
 4. Reload extension: Settings > Debug and Data Control > Click to Reload
 
-### login Issues 
+### login Issues
 
 - Check Spam folders for magic link.
-- Check if you enter the correct email during Signup. 
+- Check if you enter the correct email during Signup.
 - Click the magic link from the same device where login was requested
 - Wait a few minutes to receive the email
 
@@ -306,13 +296,13 @@ Devi AI is a Chrome extension that helps businesses monitor social media platfor
 
 - Increase time between scanning intervals from 30 minutes to 2 hours
 - Maintain regular Facebook activity outside Devi
-- New Social profile needs to warm up. 
+- New Social profile needs to warm up.
 - Do not comment alot, slowly increase your comment activity
 - If you monitoring alot of groups, try to reduce them and increase gradually
 
 ### Wrong Profile
 
-Devi AI uses already logged session in your browser of your social media profile. Just go to respective platform, connect with the correct profile, come back to Devi and refresh the page, Devi will pick the correct account. 
+Devi AI uses already logged session in your browser of your social media profile. Just go to respective platform, connect with the correct profile, come back to Devi and refresh the page, Devi will pick the correct account.
 
 ### Debug Connection Tools
 
@@ -326,7 +316,7 @@ Go to Settings > Business Info & Account Management > Debug & Data Control
 
 - Chrome, Edge, or Chromium-based browser
 - PC must remain on and connected for scanning
-- No need to be on Devi page opened or on it for monitor 
+- No need to be on Devi page opened or on it for monitor
 - Stable internet connection
 - Mobile apps only for Alerts (Devi AI extension works only in desktop browsers)
 - Cannot connect multiple accounts per platform simultaneously, you need to create seprate chrome profiles and additional subscription to monitor more accounts.
@@ -364,7 +354,6 @@ Go to Settings > Business Info & Account Management > Debug & Data Control
 - In-app chat support
 - Email: support@ddevi.com
 - **Refund Policy**: https://ddevi.com/en/legal/cancellation-policy
-
 
 ## Best Practices
 
@@ -479,3 +468,90 @@ Go to Settings > Business Info & Account Management > Debug & Data Control
 - To logout from your Devi account and delete all information, go to "Business Info & Account Management" > "Logout". [See screenshot for guidance](https://ucarecdn.com/272579d4-6592-498e-a5e1-3f2e72919746/35Logout.png).
 
 - To discover more Facebook groups you can join to monitor and find leads, go to "Social Media & Connections" > Facebook Groups & Settings", you can browse more groups or local ones. [For guidance see](https://ucarecdn.com/a9d8159d-133c-4606-9766-0ae6a3ebf8f8/36FBGr
+
+# Devi Remote: Device & Browser Access
+
+Devi Remote lets you use the Devi running in your browser from another device, or share it with another person, over a secure, end-to-end encrypted peer-to-peer connection (WebRTC). No passwords are shared.
+
+## Devi Remote: What You Can Do
+
+- View and filter your Devi leads from the iOS or Android app, or any browser at [https://web.ddevi.com](https://web.ddevi.com)
+- Reply to leads remotely
+- Schedule content remotely
+- Give a VA access to your Devi browser and connected social media accounts without sharing passwords
+- Access a team member's Devi browser and connected social media accounts
+- Give an agency access to a client's Devi, or let a client access an agency-managed Devi browser and social accounts
+
+Get the app: [https://web.ddevi.com/install](https://web.ddevi.com/install) ([iOS](https://apps.apple.com/us/app/devi-ai/id6748566297), [Android](https://play.google.com/store/apps/details?id=com.ddevi.com))
+
+Requires an active Devi plan (not available on white-label versions).
+
+## Devi Remote: Connect a Device
+
+In the Devi browser extension:
+
+1. Open Devi
+2. Click **Connect a device** in the sidebar (also in the account menu)
+3. Choose:
+
+- **Share this computer**: Devi shows a QR code and a 6-character code. The code works once and expires after 5 minutes.
+- **Connect to another computer**: use a different computer's Devi from here.
+
+4. On the other device, open [https://web.ddevi.com](https://web.ddevi.com) or the Devi app, then scan the QR code or enter the code
+5. The first time, click **Allow** in Devi on the shared computer. That device is trusted after that and reconnects on its own.
+
+Only one device can use a shared computer at a time; the newest one takes over.
+
+## Devi Remote: Team Access
+
+Team members are managed at [https://ddevi.com/dashboard/team](https://ddevi.com/dashboard/team). A team member can have their own Devi subscription.
+
+To access a team member's Devi, click **Access computer** next to them. They get an email that opens Devi on their computer with a code to send back to you.
+
+## Devi Remote: Manage Devices
+
+Open **Connect a device → Manage devices** to see the devices that can access this computer, and remove any of them at any time. A removed device needs a new code to connect again.
+
+## Devi Remote: Keep Devi Awake
+
+A sleeping computer can't be reached, and Devi can't wake it remotely. To keep it reachable, use **Connect a device → Keep Devi awake**: Devi opens a Remote tab that stops the computer from sleeping while the tab is open.
+
+- The screen can still turn off and lock
+- Keep a laptop plugged in with the lid open (closing the lid makes it sleep anyway)
+- Close the Remote tab to stop
+
+## Devi Remote: Privacy & Security
+
+**Only Devi is shared, not your browser.** A connected device can only use Devi's own features: leads, replies, posts and scheduling, keywords, scans and Devi settings. It can't:
+
+- see or control your browser, screen, tabs or other websites
+- see your passwords, cookies or login sessions
+- access files on your computer
+- change your billing or plan, or connect/disconnect your social accounts
+- add or remove trusted devices (only the shared computer can)
+
+**End-to-end encrypted, peer to peer.** Data goes directly between your devices, encrypted. Your leads and posts are not stored on or passed through Devi servers.
+
+**What Devi's servers see.** Only what's needed to connect: your account, the computer and device names, and when they connect. Never your leads, posts or messages.
+
+**You stay in control.**
+
+- Nobody connects without a code from your computer, and the first time you must click **Allow** in Devi
+- Codes work once, expire after 5 minutes, and repeated wrong guesses are blocked
+- See and remove devices any time in **Manage devices**; a removed device needs a new code
+- A connected device acts as you: it can reply to leads and publish posts with your connected accounts. Only share with people you trust.
+- Keep Devi awake is optional and asks for Chrome's permission first
+
+## Devi Remote: Important
+
+- The original browser remains the main Devi workspace. Connected devices and people use the leads, accounts and features of that browser; data is not stored on Devi servers.
+- The original computer must be on, with Chrome and Devi open. If it is asleep, shut down or offline, remote access and syncing don't work.
+
+## Devi Remote: Troubleshooting
+
+- **"Devi isn't open"**: open Chrome and Devi on the computer and make sure it's awake and online
+- **Code is wrong or expired**: get a new one in Connect a device → Share this computer
+- **"Request rejected" / "This device was removed"**: the device needs a new code
+- **"Opened elsewhere"**: another device took over; reconnect to take it back
+- **"Couldn't connect"**: usually the network. Try again or use mobile data; on an office network, ask IT to allow web.ddevi.com and remote-signal.ddevi.com
+- **Can't see Connect a device**: needs an active plan and the latest version of the Devi extension
