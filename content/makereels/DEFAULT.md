@@ -1,5 +1,24 @@
 # MakeReels.ai customer support guide
 
+## About MakeReels.ai
+
+### What is MakeReels.ai?
+MakeReels.ai is an AI-powered video creation and editing platform that lets you create and edit reels by talking or typing.
+
+Turn any topic, idea, blog or news article into a ready-made reel with background videos, music, animated text and AI narration. You can also edit your own videos using natural language commands.
+
+### What can I do with MakeReels.ai?
+- Generate reels from topics, prompts, blogs and news.
+- Create faceless reels, AI avatar videos or clone your own face and voice.
+- Edit videos by talking or typing.
+- Customize scenes, backgrounds, music, animations and branding.
+- Automatically create, schedule and publish reels on social media.
+
+### What is the difference between AI Reels Maker and AI Video Editor?
+- AI Reels Maker — Automatically creates short vertical reels from your ideas. Ideal for beginners, creators and businesses.
+- AI Video Editor — Edit existing footage or create more complex videos in multiple formats using voice and text commands.
+Both are included under the same subscription.
+
 ## Create your first reel
 
 ### How do I make a reel?
