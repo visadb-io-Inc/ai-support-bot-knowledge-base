@@ -1,123 +1,57 @@
-## About MakeReels
+# MakeReels.ai customer support guide
 
-MakeReels automatically creates viral short-form video content for any topic, converts blogs and news RSS to highly engaging reels in your own cloned face and voice. You can publish these on TikTok, Instagram, YouTube and LinkedIn or Download for your website or any other platform. Perfect for generating hundreds of AI Face Reels Or faceless text reels using your own cloned Face and voice. MakeReels.ai generates and publishes short-form vertical videos (reels) automatically. There are three reel types: **Text Reels** (AI script + background video + AI voice, AI Editing), **News Reels** (Find latest news, AI narration of the latest news), and **Face Reels** (AI avatar, lipsync only upon download not preview).
+## Create your first reel
 
-**YouTube Channel:** https://www.youtube.com/@ai_marketing_secret
+### How do I make a reel?
 
-## Getting Started
+1. Enter a topic or keyword on the [MakeReels homepage](https://makereels.ai/), such as “Things to do in New York”.
+2. Click **Generate reel**.
 
-### How to Create Reels
+MakeReels creates a draft with background videos, styled text, music and AI narration. Press **Play** to preview it. You can try this without signing up.
 
-1. Go to https://makereels.ai/
-2. Choose a topic or use custom prompt
-3. Choose a face (clone your face or use AI Faces) or no face (text overlay with bg videos
-4. Preview and edit as needed (Note: LipSync will generate when you download or publish the video. Preview will just show AI Face and voice but it wont be synced)
-6. Download or publish directly to social media (paid plans)
-7. Create Automation: AI will create and publish to your selected social media. (paid plans)
+### Do I need an account to edit or download my reel?
 
-**Tutorial Videos:**
+You can generate, preview and manually edit a draft without signing up. Sign in to use spoken or typed AI edits, download or publish. Free downloads include a watermark. For watermark-free subscription downloads, choose Creator or higher.
 
-- English: https://www.youtube.com/watch?v=fRNdTmZ9nV4&t=359s
-- Spanish: https://youtu.be/co8fXzTI6Do
-- Portuguese: https://youtu.be/l3__PL-oJuE
+## Optional choices before you generate
 
-### News Reels
+### What happens if I leave everything as it is?
 
-- Go to https://makereels.ai/news-reels
-- Enter topic to find latest news.
-- Click on any news headline item to generate reels
-- Choose a newscaster face or upload yours or just select No Face for text based news reels. LipSync will only generate when you download or publish the video. Preview will just show AI Face and Voice but it wont be lipSynced. 
-- Customize font, text, bg vidoes then Download or Publish directly
-- Optional: Add RSS Links to create automation worflow for automatic news reels creation and publishing.
+The homepage opens **AI Reels Maker** by default. It uses the **Top 5** template, **No Face** and your browser’s language. Your reel is vertical (9:16). You can leave every setting as it is.
 
-**Tutorial Videos:**
+### How do I make a faceless reel?
 
-- English: https://youtu.be/S40URUEUFog
-- Spanish: https://youtu.be/m4vyEA0A4p4
-- Portuguese: https://youtu.be/xMlPHkiN7xI
+Enter your topic and click **Generate reel**. Faceless reels are the default. If you previously chose an avatar, open **Avatar → No Face (Text reel)**. You’ll still get background visuals, on-screen text and narration.
 
----
+### How do I add an AI presenter or use my own face?
 
-## Plans & Pricing
+Click **Avatar** below the topic field. In **Choose a face**, select an AI presenter, choose a saved face or click **Clone yourself** to use your own face. Then click **Generate reel**. Only clone your own face.
 
-### Pricing Structure
+### How do I change the reel language?
 
-- Prices may be shown in local currency but charges in USD.
-- Geo-based discounted pricing for countries like India and parts of Africa
-- Annual plans offer discounts compared to monthly plans
-- See your local pricing and country based discounts on https://makereels.ai/en/pricing
+Click the language shown below the topic field and choose a language before generating. MakeReels starts with your browser’s language. The script and narration must use the same language.
 
+### How do I choose a different content template?
 
-There are four plans: **Free**, **Creator**, **Automated Reels**, and **Automated Reels Pro**.
+Click **Top 5** below the topic field or browse **Or, choose templates** on the homepage. Select the format you want, enter your topic and click **Generate reel**.
 
-### Free Plan
+### How do I start with news, a blog link or a custom prompt?
 
-**Price:** $0/month
+Under **Or, start with one of these**, choose the card for news, a blog URL or a custom prompt. The same row includes options for your clone and AI avatar reels. The next row contains templates for content reels.
 
-The Free plan lets you try MakeReels with a limited monthly allowance. Reels exported on the Free plan include MakeReels.ai branding (watermark).
+### When should I use AI Video Editor?
 
-- **5 Automated Reels per month.** Type any text prompt and AI generates a complete reel — up to 5 per month.
-- **10,000 free image & video library.** Browse and use thousands of royalty-free photos and clips directly inside the app.
-- **50 AI image generations per month.** Create up to fifty unique AI images per month for reel backgrounds.
+Use **AI Reels Maker** for a quick vertical reel from a topic. Choose **AI Video Editor** for longer videos, other formats or advanced editing. Both support spoken and typed edits under the same subscription. You can’t move projects between editors.
 
+## Plans and monthly allowances
 
-### Creator Plan
+### How much does MakeReels.ai cost?
 
-**Price:** $19/month for US, cheaper for other countries. 
+US monthly prices are **Free $0**, **Creator $19**, **Automated Reels $34** and **Automated Reels Pro $54**. Both editors share a subscription. The reel allowances below apply to AI Reels Maker. Check [local pricing](https://makereels.ai/en/pricing) for country discounts, including India and parts of Africa, and annual savings. Prices may display in local currency. Charges are in USD.
 
-- **100 Text & News Reels per month.** Create up to 100 automated reels on demand each month.
-- **10 Face Reels per month.** Export up to 10 AI face (talking-head) reels every month.
-- **No watermark.** Export and publish reels without any MakeReels.ai branding.
-- **Publish on 2 platforms.** Connect and publish to up to 2 social media platforms (for example, Instagram + TikTok).
-- **1 Auto-Pilot workflow.** AI writes, creates, and publishes reels for you automatically. One workflow included.
-- **200+ AI faces.** Pick from over 200 ready-made talking-head faces to narrate your face reels.
-- **50+ HQ AI voices.** Access 50+ premium AI voices in multiple languages and accents.
-- **250 AI image generations per month.** Generate up to 250 AI-created images per month for your reels.
-- **1M+ media library.** Access over 1 million royalty-free images and videos.
+### How do the four plans compare?
 
-
-### Automated Reels Plan
-
-**Price:** $34/month for the US, cheaper for other countries. 
-
-- Everything in the **Creator** plan, plus:
-- **Unlimited Text & News Reels.** Type any text prompt and AI generates a complete reel. All templates, no monthly cap.
-- **30 Face Reels per month.** Export up to 30 AI face (talking-head) reels every month.
-- **7 Auto-Pilot workflows.** Set up 7 automation templates. AI creates up to 30 reels per month and automatically schedules and publishes them without anyone entering a prompt. Review before publishing is possible.
-- **1M+ free videos & images.** Access 1 million+ HD-quality videos and images to use as backgrounds. Royalty-free, commercial use allowed.
-- **Upload your own videos & images.** Use your own media as backgrounds for your reels.
-- **News RSS → Reels automation.** Add keywords or an RSS feed. AI finds or fetches the latest news, generates a timely reel, and publishes it automatically.
-- **Multi-platform publishing.** Connect your Instagram, TikTok, and YouTube accounts. Finished reels post themselves at scheduled times or immediately after creation.
-- **Clone your voice.** Record a sample of your voice once. AI uses your voice and style to narrate any reel you create.
-- **Clone up to 3 faces.** Clone your own face and reuse it as a talking head across your reels — up to 3 faces.
-- **High-quality AI voices.** Choose from premium synthetic voices speaking all supported languages.
-- **500 AI image generations per month.** Generate up to 500 unique AI images per month for reel backgrounds.
-- **Human chat support.** Access support via chat with priority response, Monday–Friday 8AM–4PM New York time.
-- **1 team member.** Invite one collaborator to work on your account.
-
-Also carried over from Creator: no watermark, 200+ AI faces, 50+ HQ AI voices.
-
-
-### Automated Reels Pro Plan
-
-**Price:** $54/month
-
-- Everything in the **Automated Reels** plan, plus:
-- **Unlimited Text & News Reels.** All templates, branding, no monthly cap.
-- **60 Face Reels per month.** Export up to 60 AI face (talking-head) reels every month.
-- **20 Auto-Pilot workflows.** Set up 20 automation workflows. AI creates up to 80 reels per month and automatically schedules and publishes them with no human prompt or effort. Review before publishing is possible.
-- **10M+ free videos & images.** Access 10 million+ HD-quality videos and images to use as backgrounds. Royalty-free, commercial use allowed.
-- **News RSS → Reels automation.** Add keywords or an RSS feed. AI finds or fetches the latest news, generates a timely reel, and publishes it automatically.
-- **Clone your voice.** Record samples of your voice and accent. AI narrates in your cloned voice across all supported languages.
-- **Clone up to 10 faces.** Clone your own face and reuse it as a talking head across your reels — up to 10 faces.
-- **1,000 AI image generations per month.** Create up to 1,000 unique AI-generated visuals monthly.
-- **Human chat & phone support.** Call our support hotline for real-time assistance, 9AM–6PM New York time.
-- **2 team members.** Add two additional active users who can create, edit, or publish reels under the same subscription.
-
-Also carried over: no watermark, upload your own media, multi-platform publishing, 200+ AI faces.
-
-
-### Quick Comparison
+Reel and AI image allowances are monthly. Workflow counts are the number of automations you can set up.
 
 | Feature | Free | Creator | Automated Reels | Automated Reels Pro |
 |---|---|---|---|---|
@@ -134,319 +68,336 @@ Also carried over: no watermark, upload your own media, multi-platform publishin
 | Face Cloning | No | No | Up to 3 | Up to 10 |
 | News RSS Automation | No | No | Yes | Yes |
 | Support | — | — | Human chat | Chat & phone |
-| Team Members | — | 0 | 1 | 2
+| Team Members | — | 0 | 1 | 2 |
 
+### What can I do on the Free plan?
 
-### Auto-Pilot Workflow Limits
+Free includes 5 text or news reels and 50 AI image generations per month, plus 10,000 stock images and videos. Sign in to download with a MakeReels.ai watermark. Free excludes face reel exports, direct social publishing, personal background uploads and Auto-Pilot.
 
-Auto-Pilot workflows generate and publish reels automatically on a schedule, with no manual prompting required. Review before publishing is available.
+### What does Creator include for $19 a month?
 
-- **Creator:** 1 workflow.
-- **Automated Reels:** 7 workflows, generating up to 30 reels per month via Auto-Pilot.
-- **Automated Reels Pro:** 20 workflows, generating up to 80 reels per month via Auto-Pilot.
+Creator includes 100 text or news reels, 10 face reels and 250 AI image generations monthly. It includes watermark-free exports, publishing to two platforms, one Auto-Pilot workflow, 200+ AI faces, 50+ high-quality AI voices and 1M+ stock assets. Personal background uploads, cloning and news RSS automation require Automated Reels or Pro.
 
-Note: "Unlimited Text & News Reels" refers to reels you create on demand. Reels generated automatically through Auto-Pilot workflows are subject to the per-plan Auto-Pilot limits above.
+### What does Automated Reels include for $34 a month?
 
+Automated Reels includes unlimited on-demand text and news reels across all templates, 30 face reels and 500 AI images monthly. Seven Auto-Pilot workflows can generate up to 30 reels per month in total. It includes watermark-free exports, multi-platform publishing, 1M+ stock assets, personal media uploads, 200+ AI faces, 50+ AI voices, voice cloning, up to 3 face clones, news RSS automation, one collaborator and priority human chat.
 
+### What does Automated Reels Pro include for $54 a month?
 
-#### Credits System
+Pro includes unlimited on-demand text and news reels, 60 face reels and 1,000 AI images monthly. Twenty Auto-Pilot workflows can generate up to 80 reels per month in total. Pro includes 10M+ stock assets, personal media uploads, watermark-free exports, multi-platform publishing, news RSS automation, 200+ AI faces, 50+ AI voices, voice cloning, up to 10 face clones, two collaborators and chat and phone support.
 
-- One-time purchase option without subscription, never expired.
-- One credit for 1 reel generation
-- Remove watermarks and HD quality video
-- Schedule reels on TikTok, YouTube, Instagram and LinkedIn
-- Does not include voice cloning or automations
-- Credits are not refundable
-- Purchase credits: https://makereels.ai/api/stripe/purchase-credit?credits=10
+### Does unlimited include Auto-Pilot and face reels?
 
-### Billing & Refunds
+Unlimited applies only to text and news reels you generate on demand on Automated Reels and Pro. Automated Reels allows 30 Auto-Pilot reels and 30 face reels monthly. Pro allows 80 Auto-Pilot reels and 60 face reels monthly. Workflow limits apply across the account’s workflows, not per workflow.
 
-- Refunds accepted within 24 hours of delivery
-- Plans can be changed, canceled, or new accounts purchased
-- Complex billing inquiries transferred to Senior Support
+### Which plan lets me upload my own videos and photos?
 
-## Features & Capabilities
+For AI Reels Maker backgrounds, choose Automated Reels or Automated Reels Pro. Free and Creator include stock media. These background upload limits are specific to AI Reels Maker.
 
-### AI Viral Content Creation Options
+## Credits, billing and refunds
 
-- Custom prompts for specific topics
-- Business promotion & industry insights
-- News reels generation from RSS or Topic
-- Viral Top 5 lists and Rankings
-- UGC & Ads with AI Influencers
-- Motivational content
-- Blog link conversion to reels
-- Generate quiz, statistics, jokes, insights, daily tips, famous quotes, testimonials
+### Can I buy credits without subscribing?
 
-### Reel Characteristics
+Yes. [Buy 10 credits](https://makereels.ai/api/stripe/purchase-credit?credits=10) as a one-time purchase. One credit covers one reel generation. Credits never expire and are nonrefundable. They exclude voice cloning and automations.
 
-- Length controlled by number of scenes (typically 5-7 scenes, up to 8)
-- Various transition options and text animation styles
-- Option to add captions, stickers, and hashtags
-- All content is royalty-free including videos, sound, voice-over, and effects
-- AI Faces & Voices are not real humans. No Copyrights. Free to use however you like. 
-  
+### What export and scheduling options come with credits?
 
-### AI Voice & Voice CLoning Features
+Credits support HD output and scheduling for TikTok, YouTube, Instagram and LinkedIn. For the watermark terms of a specific credit purchase, confirm with support@makereels.ai before buying. Free plan downloads include a watermark.
 
-- AI-generated Face lipsync and voice narrations in 30+ languages, accents and styles
-- Voice cloning for multiple languages and accents (paid feature)
-- Test voice cloning for free before signing up: https://makereels.ai/en/voice-cloning
-- Paid version use advance Voice Cloning from ElevenLabs
-- User have full control of their cloned face & voice. Incl. deleting permanantly.
-- Same language required for both voice narration and text
+### How do I upgrade, change or cancel my subscription?
 
-### Customization Options
+Select the correct project at the top left, then open **Menu → Billing & Settings**. You can change plans or cancel at any time. Contact support for additional accounts or complex billing changes. [View screenshot](https://ucarecdn.com/e3abc8e8-887f-49df-908c-ae7f2cd4c513/30ManageBilling.png)
 
-- Change background videos/images
-- Adjust text and font size
-- Add logos and branding
-- Change background music and adjust volume
-- Change the location of AI Avatar in the scene. 
-- Multiple video styles and effects
+### Why does my account still say Free after I paid?
 
-## Product Guide & How To's
+Check the project selector at the top left. Choose the project marked **Paid**. If no project shows the subscription, contact support@makereels.ai and ask for a billing review.
 
-- Select the correct screen and select the tool language, To change the language, click on “English”, screenshot for guidance: https://ucarecdn.com/5483239a-fbb6-4bfa-96e3-db4585d77a98/01TypeofReelandLanguage.png.
+### Can I request a refund?
 
-- Select the type of reel that you want to generate from templates, To select a template, click on the button that reads “Top 5”, screenshot for guidance: https://ucarecdn.com/a080d188-cfca-438e-aeb6-8b3e9555c44b/02SelectTypeofReel.png.
+For subscription refunds, contact support@makereels.ai within 24 hours of delivery. One-time credit purchases are nonrefundable. Complex billing questions go to Senior Support.
 
-- You can modify the language of your reel. To change the language of your reel, click on the button that reads “English”, screenshot for guidance: https://ucarecdn.com/c709573b-5e26-4570-81f1-2d25f8e3e25d/03LanguageReel.png.
+## Customize scenes and backgrounds
 
-- You can go to the Menu in the top right corner to access other tool features and settings. To access the “menu” go to the top right corner, screenshot for guidance: https://ucarecdn.com/9cc72eb0-05e7-4bb6-8843-483187d66bb8/04MenuAccess.png.
+### How do I preview a scene or find its controls?
 
-- You can manage the automations you’ve created or add more from the Menu on the top right corner. To add or remove Automations, click on the Menu button on the top right corner and select “Automations”, screenshot for guidance: https://ucarecdn.com/9cc72eb0-05e7-4bb6-8843-483187d66bb8/04MenuAccess.png.
+In **Scenes**, use the thumbnail and timestamp to find the scene, then select its card. The scene card shows **Media**, **AI image**, **Fine-tune** and **Delete**. Use the playback bar below the preview to jump to a point in the reel.
 
-- To browse the reels you’ve created, click on the Menu button on the top right corner and select “My Reels”, screenshot for guidance: https://ucarecdn.com/9cc72eb0-05e7-4bb6-8843-483187d66bb8/04MenuAccess.png.
+### How do I edit the script and update the narration?
 
-- To add or remove accounts from makereels such as Instagram, LinkedIn, Youtube or TikTok, click on the Menu button on the top right corner and select “Connections”, screenshot for guidance: https://ucarecdn.com/9cc72eb0-05e7-4bb6-8843-483187d66bb8/04MenuAccess.png.
+Click the text in **Scenes**, make your changes and press **Play**. MakeReels regenerates the narration when you play the draft. If you still hear the old wording, check the scene text and press **Play** again.
 
-- To manage your makereels billing, click on the Menu button on the top right corner and select “Billing & Settings”, screenshot for guidance: https://ucarecdn.com/9cc72eb0-05e7-4bb6-8843-483187d66bb8/04MenuAccess.png.
+### How do I add, reorder or delete scenes?
 
-- You can edit your profile on makereels from the Menu on the top right corner. To manage your profile, click on the Menu button on the top right corner and select “Edit Profile”, screenshot for guidance: https://ucarecdn.com/9cc72eb0-05e7-4bb6-8843-483187d66bb8/04MenuAccess.png.
+- **Add** a scene using the add-scene control in **Scenes**.
+- **Move** a scene by dragging the dots below its thumbnail.
+- **Delete** a scene by selecting it and clicking **Delete**.
 
-- You can join our Affiliate Program and start earning rewards from the Menu on the top right corner. To join our Affiliate Program, click on the Menu button on the top right corner and select “Affiliate Program”, screenshot for guidance: https://ucarecdn.com/9cc72eb0-05e7-4bb6-8843-483187d66bb8/04MenuAccess.png.
+### Why can’t I add a ninth scene?
 
-- To log out from your profile, click on the Menu button on the top right corner and select “Logout, screenshot for guidance: https://ucarecdn.com/9cc72eb0-05e7-4bb6-8843-483187d66bb8/04MenuAccess.png.
+AI Reels Maker allows up to **8 scenes** to help keep reels under a minute. The exact length depends on the narration. For longer projects, start in **AI Video Editor**. Maker projects cannot transfer.
 
-### Customizing Reel Guide after Generation
+### How do I make a scene shorter or change the reel’s length?
 
-- To edit the text content of your reel or the title, you should go to the tab "Content", [screenshot for guidance](https://ucarecdn.com/691f99d0-2ec3-46f1-af3e-9bd5a567210e/05EditReelText.png).
+Scene length follows the narration. Shorten the scene text and press **Play** to update it. For the whole reel, change **Normal (1x)** under **Voice → AI Voice** or **Voice → Clone your Voice**. Faster narration shortens the reel. Slower narration lengthens it.
 
-- To change the background of your reel for another stock video or photo, upload your own material, or generate the image with AI based on your text, click on the camera or magic icons, [screenshot for guidance](https://ucarecdn.com/f3f4dac4-12c1-407d-a278-3e2e4f1b547a/06Changebackground.png).
+### How do I replace the background in one scene?
 
-- To edit the text content of your scenes or remove one, you can refer to the [following screenshot](https://ucarecdn.com/ce937d6f-7a1a-43bc-b585-fde97e29fef4/07Editscenetextorremovescene.png).
+Select the scene and click **Media**. Search **Free Videos** or **Free Photos**, or choose **Let AI Pick** for an automatic selection. The active item is marked **Selected**. Use **Apply to all** only if you want the same background in every scene.
 
-- To create or save the final screen text, click on "Saved Texts", [see screenshot for reference](https://ucarecdn.com/0e5101f3-3298-49ec-983e-84c925e20cd9/08EndText.png).
+### Can I use my own video or photo as a background?
 
-- To deactivate the voice over in your reels, Go to 'Voice Tab' and toggle the button that says "Voice Over & Cloning", [screenshot for guidance](https://ucarecdn.com/7148dd46-0fee-4393-966b-a7bcf5efe266/09VoiceContent.png).
+On Automated Reels or Automated Reels Pro, select the scene and open **Media → Your Uploads**. Choose your file. To use the same background throughout the reel, click **Apply to all** on the selected item.
 
-- To change the selected voice on your reel, you need to click on "AI Voice" to see the settings.
-  To edit the voice of your reel, go to "AI Voice", [see screenshot for guidance](https://ucarecdn.com/7148dd46-0fee-4393-966b-a7bcf5efe266/09VoiceContent.png).
+### How do I generate a picture for a scene?
 
-- To select a cloned voice, change the speed of your voice, or stop the cloned voice sound, go to the tab "Clone your Voice".
-  Select a clone voice, change the speed, or stop the cloned voice sound from the tab "Clone your voice", [screenshot for reference](https://ucarecdn.com/27cc782b-839d-48dc-9396-2263bd2b82fe/10CloneVoice.png).
+In **Scenes**, select the scene and click **AI image**. In the media window, open **AI Photos** to generate an image. **Currently Used** shows media already in use.
 
-- To clone your voice, go to the tab "Clone your Voice", and [follow the steps on the screenshot here](https://ucarecdn.com/da65840e-20af-4ac6-8060-2316cc2f46f4/10CloneVoice2.png).
+### How do I remove media without deleting the scene?
 
-- You can manage the music in your reels, go to the tab "Background Music". To edit the music settings on your reel, go to the tab "Background Music", mute it or select a different song, [screenshot for reference](https://ucarecdn.com/42e34cce-6e11-44ef-8abb-53d758584d0b/11BackgroundMusic.png).
+Open **Scenes → Media** and use **Remove** on the selected media. The separate **Delete** button on the scene card removes the scene itself.
 
-- You can mute the transition sound or change it for another. To remove or change the transition sound in your reels, go to the "Transition Sound" tab, [screenshot for reference](https://ucarecdn.com/1a16202f-4a68-4992-9737-6895566c2f89/12TransitionSound.png).
+### How do I change the colors of just one scene?
 
-- You can add or remove a logo, add a text or image logo, and manage its settings from the tab "Logo & Style" > "Logo". Edit your logo, add an image or remove the logo from the tab "Logo & Style", [screenshot for reference](https://ucarecdn.com/5dee694b-63f3-4cf9-9092-6c7ca013b478/13EditLogo.png).
+In AI Reels Maker, select the scene under **Scenes** and click **Fine-tune** to change its colors and accent. The **Styles** panel also has an **Accent color** control for the reel.
 
-- You can create a template with the settings you have selected in your current reel. To create a template with the settings you selected, go to "Logo & Style" > "Templates" and create a new one, [screenshot for reference](https://ucarecdn.com/b84e3f1b-0f0e-4c0f-9270-fa89116e77a2/14EditTemplate.png).
+## Edit with AI
 
-- To edit the font in your reel, go to the tab "Logo & Style" > "Fonts", [screenshot for reference](https://ucarecdn.com/98598089-708b-43fa-bc40-bb944da2b156/15EditFont.png).
+### Can I edit my reel by talking or typing?
 
-- To edit the style of your reel's text, go to the tab "Logo & Style" > "Fonts", you'll be able to bold, underline, change color, overlay, and more, [screenshot for reference](https://ucarecdn.com/536daafa-458e-490d-af27-5df6e5509355/16EditStyle.png).
+Sign in to give spoken or typed editing instructions. For spoken commands, click **AI Voice Edit** at the top of the draft. You can still edit scenes manually as a guest.
 
-- To edit add numbering to your reel scenes or edit the sound, format or movement of the numbers, go to "Logo & Style" > Styles", [screenshot for reference](https://ucarecdn.com/539a1278-90f2-4040-ae87-93296466ae40/16EditStyle2.png).
+### What is the difference between AI Voice Edit and AI Voice?
 
-- You can remove the transitions in your reel or select a different one from the tab "Logo & Style" > "Transitions", [screenshot for reference](https://ucarecdn.com/c2af094c-fea4-4752-86af-55205021cda1/17EditTransition.png).
+Use **AI Voice Edit** at the top of the draft to give spoken editing instructions. Sign in first. Use **Voice → AI Voice** to choose the narrator viewers hear in the reel.
 
-- To add a sticker to your reel, click on the "Stickers" button that you can find under your video, [screenshot for reference](https://ucarecdn.com/98d58e47-ae8b-40d4-81b6-f13ae7419c92/18ScheduleDonwloadStickers.png).
+### Does the AI button below the preview open AI Voice Edit?
 
-- To download or schedule you reel, click on the buttons "Download" OR "Schedule" that are next to your video, [screenshot for reference](https://ucarecdn.com/98d58e47-ae8b-40d4-81b6-f13ae7419c92/18ScheduleDonwloadStickers.png).
+No. The **AI** button below the AI Reels Maker preview changes font color and background video. Use **AI Voice Edit** at the top for spoken editing instructions. Both spoken and typed AI editing commands require sign-in.
 
-### News Reels Guide
+## Customize narration, music and sound effects
 
-- You can save the searches when you create a news reel. To save a keyword for your news reels, add the keyword and then click on save, [screenshot for reference](https://ucarecdn.com/7f8ac978-3f4b-4033-b10e-cf49755f4923/19NewsKeyword.png).
+### How do I change the narrator, accent or speaking speed?
 
-- You can browse topics when creating news reels, [see screenshot for reference](https://ucarecdn.com/74277b66-9f47-4ecc-9461-542cf3355850/21NewsTopics.png).
+Open **Voice → AI Voice** and enable **Voice Over & Cloning**. Play a sample, then click **Select**. Use **Show More**, **Explore voices in other accents** or **Explore voices in other languages** to browse. Use the speed menu marked **Normal (1x)** to adjust delivery.
 
-- You can add your own RSS when finding news for your reels. To add your own RSS, click on "Add RSS", [see screenshot for reference](https://ucarecdn.com/7db2a652-687b-4467-aca5-38a6210e1be7/22NewsRSS.png).
+### How do I use my cloned voice?
 
-- You can create a news reels from an online link. To create a news reels from an online link, click on "Create from link", [see screenshot for reference](https://ucarecdn.com/b456d873-861c-49df-bfdc-66826d80abf7/23NewsLink.png).
+On Automated Reels or Automated Reels Pro, open **Voice → Clone your Voice** and enable **Voice Over & Cloning**. Preview your saved clone and click **Select**. If you already have a clone, **Record Another Voice** starts another recording. You can save as many voice clones as you like. Only clone your own voice. Preview the sample before saving.
 
-### Blog to Reel Guide
+### Can I turn off narration and keep music?
 
-- To create a reel from a blog URL, go to the Blog to URL tab, add your link and click on "Create Reel", [see screenshot for reference](https://ucarecdn.com/5941d12c-d9c2-4996-a9f5-9874ee55b3e4/24BlogReel.png).
+Turn off **Voice Over & Cloning** under **Voice → AI Voice**. Leave **Voice → Background Music** enabled.
 
-### Automations Worlflows
+### How do I change the background track or make it quieter?
 
-### What is Automation workflow
+Open **Voice → Background Music**. Choose a mood, play a sample and click **Select**. Set **Volume** to **Low**, **Medium** or **High**. If the music competes with the narration, try **Low**. Turn off **Background Music** to remove it.
 
-Automation worlflows allows users to create and publish reels without human intervention on 100% autopilot. Users can set reels to "Review" mode so auto-created reels aren't published automatically.
+### Can I upload my own song?
 
-**Automation Tutorial:** https://youtu.be/ET6xYCjKj-U?si=TYGeHQsi9caDsgxf
+AI Reels Maker does not currently support custom music uploads. Choose a track from **Voice → Background Music** or switch background music off.
 
-- Spanish: https://youtu.be/1ETzRBO3w6A
-- Portuguese: https://youtu.be/xMlPHkiN7xI
+### How do I remove the whoosh between scenes?
 
-### Automations Guide & How To's
+Open **Voice → Transition Sound** and turn it off. To change the sound instead, preview **Whoosh Hammer** or **Whoosh Motion** and click **Select**. For the visual effect, open **Styles** and scroll to **Background Transition**.
 
-You can create automations workflow to forget about all the manual work. You can decide if they will be automatically published or with your manual approval. To create an automation, click on the Menu on the right top corner, and then on "Automations". Then, click on "Create Automation", [see screenshot for reference](https://ucarecdn.com/99eda07c-33ff-4196-80e0-f95a9acd5b43/25CreateAutomation.png).
+## Customize your logo
 
-- If you created an automation, and it is not getting posted, make sure you made that automation LIVE. Click on the Menu on the right top corner, and then on "Automations". Make sure to click on the "Make Live" button, [see screenshot for guidance](https://ucarecdn.com/63de1a37-82b1-4cd6-9569-1ac2e48042f4/26PublishAutomation.png).
+### How do I change or remove the words “Your Logo”?
 
-- You can decide if you want your automation to go live immediately or if you want to watch your reel before your audience sees it. To manage these settings, when you create or edit an automation, you need to select either Auto Publishing or Manual Publish, [see screenshot for reference](https://ucarecdn.com/8bd37e12-494b-46ee-9801-d122c13abcda/27AutomationType.png).
+Open **Logo → Only Text** and replace **Your Logo** in **Logo Text**. Turn off **Use Logo** to hide your branding. This setting controls your own logo and does not determine plan watermarks.
 
-- You can see all the reels you've created. Go to the Menu on the top right corner, and click on "My Reels". To browse your reels and see drafts, published, scheduled, and the ones waiting for approval from your automations, go to "My Reels", [see screenshot for reference](https://ucarecdn.com/84d9658f-2ecd-4b95-9d11-dc92e72eee78/28SeeYourReels.png).
+### How do I upload a logo or show an icon beside my name?
 
-- You can connect Youtube, LinkedIn, Instagram, and Tiktok. To add a new connection, go to the Menu on the top right corner and select "Connections".
-  Go to "Connections" to add a new social media account to publish your reels, [see screenshot for guidance](https://ucarecdn.com/7a6d698a-37a2-4793-b31d-16095865183d/29ConnectSocialMedia.png).
+Enable **Use Logo** in **Logo**. Choose **Full-Size Logo → Upload Logo** for an image. The recommended logo size is 600 × 250 px. Exact dimensions are optional. Choose **Icon with Text** to pair an icon with text.
 
-- To upgrade or cancel your subscription, go to the Menu on the top right corner and click on "Billing & Settings". Go to "Billing & Settings" to manage or cancel your subscription. [See screenshot for reference](https://ucarecdn.com/e3abc8e8-887f-49df-908c-ae7f2cd4c513/30ManageBilling.png).
+### How do I move or animate my logo?
 
-- You can add collaborators to your makereels.ai account for your team to help you manage your content. To add or remove collaborators to your makereels.ai account, or accept a collaborator invitation, go to the Menu on the right top corner, and click on "Billing & Settings", [follow the steps on the following screenshot](https://ucarecdn.com/7b669c48-f2a6-457a-aace-2ea304bb720c/31AddCollaborator.png).
+In **Logo → Logo Position**, choose left, center or right along the top or bottom. Under **Logo Effect**, choose **None**, **Fade**, **Slide Down** or **Pop**.
 
-## Social Media Integration
+## Customize text, colors and transitions
 
-### Supported Platforms
+### How do I change the look, font or accent color?
 
-- Instagram (requires Facebook Business account)
-- TikTok
-- YouTube Shorts
-- LinkedIn
-- Note: Facebook pages not directly supported
+Changes in **Styles** apply to all scenes in AI Reels Maker. Open **Styles → Look** and choose **Classic**, **Slam**, **Outline**, **Pop Shadow** or **Highlighter**. Under **Customize**, adjust **Font**, **Accent color**, **Title label** and **Bottom shade**. Check the preview for readability.
 
-### Instagram Connection Setup
+### How do I make all words appear at once?
 
-1. Create a Facebook Business Account
-2. Link Instagram to Facebook Business page
-3. Log in through Facebook when connecting
-4. Video guide: https://youtu.be/N7RSEgJNlb4?si=5ZpURMdxVfurR-Ec
+Under **Styles → Word animation**, select **All at once**. Other options include **Rise**, **Drop**, **Pop**, **Slam**, **Fade** and **Highlight word**.
 
-### Publishing Features
+### How do I move or center the text?
 
-- Direct publishing to connected platforms
-- Scheduling capabilities
-- Multiple platform simultaneous posting
-- Review drafts before publishing
+In **Styles**, scroll to **Text position and alignment**. Choose the position for the title, content or end text. Use the corresponding alignment control to select left, center, right or **Default**.
 
-## Project Management
+### How do I hide the numbers or create a countdown?
 
-### Project Features
+Under **Styles → Content Numbering**, switch numbering off to hide the numbers. For a countdown, leave it on and set **Direction** to **Reversed**. Choose the number **Format** and select **No Sound** or **With Sound** for numbering.
 
-- Multiple projects support (useful for different clients/businesses)
-- Draft saving feature
-- One project per business (additional licenses needed for multiple businesses)
-- Collaboration features (Pro plan)
+### How do I change or remove the transition between backgrounds?
 
-### Accessing Projects
+Scroll to **Styles → Background Transition**. Choose **None** to disable the visual effect or select **Fade**, **Zoom**, **Right to Left**, **Left to Right**, **Top to Bottom**, **Bottom to Top**, **Wipe**, **Flip**, **Clock Wipe**, **Iris** or **Lighten**. Manage the audio separately in **Voice → Transition Sound**.
 
-- Menu > My Reels > Saved Reels for drafts
-- Menu > Connections for social media accounts
-- Top left corner to switch between projects
+### Can I reuse my custom style on another reel?
 
----
+Scroll to **Styles → Templates** and click **Create New Template**. You can save multiple custom templates. Each saved style can be applied to other reels that use the same look.
 
-## Technical Information
+## Download and publish
 
-### System Requirements
+### How do I download or publish my reel?
 
-- Modern web browser (Chrome recommended)
-- Stable internet connection
-- Sufficient device processing power for free plan users
+Review the preview and check for **All Saved**. Click **Export & Publish** at the top right. Downloading and publishing require an account.
 
-### Mobile & Desktop Access
+### How do I remove the MakeReels.ai watermark?
 
-- Web-based application
-- Lite App version available: https://makereels.ai/en/mobile-install
-- Responsive web design
-- Some features work better on desktop
+Sign in to download an AI Reels Maker reel. Free downloads include the MakeReels.ai watermark. Creator, Automated Reels and Pro include watermark-free downloads. Turning off **Logo → Use Logo** only hides your own branding.
 
-### Video Quality
+## Reel types, avatars and voice cloning
 
-- Free plan: Videos rendered on user's device (quality varies by hardware)
-- Paid plans: Server-side rendering for highest quality
+### What kinds of reels can I make?
 
-## Troubleshooting
+Create text reels with narration and background footage, news reels from topics or feeds, and face reels with a presenter. Ideas include Top 5 lists, business promotions, industry insights, UGC-style ads, quizzes, statistics, jokes, daily tips, motivational quotes and testimonials.
 
-### Common Issues & Solutions
+### Why is my avatar’s mouth out of sync in the preview?
 
-#### Download Problems
+Face and news reel previews show the presenter and play narration before lip sync is generated. MakeReels generates lip sync when you download or publish. If the exported video is still out of sync, contact support.
 
-1. May not work on old phones browsers.
-2. Try using a PC for better processing power
-3. Consider upgrading to paid plan for server-side rendering
+### Can I try voice cloning for free?
 
-#### Instagram Connection Issues
+Try the [voice cloning demo](https://makereels.ai/en/voice-cloning) before signing up. Using a cloned narrator in AI Reels Maker requires Automated Reels or Pro. Paid voice cloning uses ElevenLabs. Record clear samples, preview the result and re-record if needed.
 
-1. Ensure Facebook Business account is properly set up
-2. Link Instagram to Facebook Business page correctly
-3. Log in through Facebook account when connecting
+### How many faces and voices can I clone?
 
-#### Subscription Issues
+Automated Reels includes up to 3 face clones and Pro includes up to 10. Both allow unlimited saved voice clones. Only clone your own face and voice. You can delete saved clones permanently.
 
-- Confirm which project has the subscription (check top left)
-- Select the correct project with active subscription says 'PAID' in front of the project name. 
+### Can I narrate in a different language from the text?
 
-#### Known Limitations
+AI Reels Maker uses the same script for narration and on-screen text, so both must use the same language. Voices are available in 30+ languages. Browse **Voice → AI Voice** for languages and accents.
 
-- Arabic text alignment issues (being worked on)
-- Cannot remove source attribution from news reels
-- Limited to one connected social media account per platform. Add a new project to connect a separate account.
+### Can I use stock footage in business reels?
 
-## Best Practices
+MakeReels provides royalty-free library media. Automated Reels and Pro include HD stock videos and images for commercial use. For licensing questions about a specific asset, contact support@makereels.ai.
 
-### Content Strategy
+## News and blog reels
 
-- Post 5-7 reels per week around education, statistics, insights, jokes/humor
-- Use News Reels to share latest industry news for authority building
-- Engage with comments and share in stories
-- Mix faceless reels with occasional face-to-camera content (monthly)
+### How do I turn a headline into a reel?
 
-### AI Face, Voice & Language
+Open [News Reels](https://makereels.ai/news-reels), enter a topic or browse topics and select a headline. Choose a newscaster, your own face or **No Face**. Edit the draft and use **Export & Publish**. [View screenshot](https://ucarecdn.com/74277b66-9f47-4ecc-9461-542cf3355850/21NewsTopics.png)
 
-- Clone only your own face and voice (not others)
-- Record multiple samples for high accuracy of cloned voice
-- Use same language for both voice and text
-- Listen to your clone voice samle before saving. If not correct, record your sample again.
-- Only 2 saved voice cloned is allowed.
+### How do I save a news search?
 
-## Account Management
+Enter a keyword in News Reels and click **Save**. [View screenshot](https://ucarecdn.com/7f8ac978-3f4b-4033-b10e-cf49755f4923/19NewsKeyword.png)
 
-### Collaborator Management
+### How do I add my own RSS feed?
 
-= Add or remove team members and collaborators: https://makereels.ai/:a/settings#collaborators
+In News Reels, click **Add RSS** and enter the feed link. Automated generation and publishing from an RSS feed require Automated Reels or Pro. [View screenshot](https://ucarecdn.com/7db2a652-687b-4467-aca5-38a6210e1be7/22NewsRSS.png)
 
-### Subscription Management
+### How do I make a news reel from a URL?
 
-- Cancel anytime: https://makereels.ai/:a/settings#billing
-- Change plans available
+In News Reels, select **Create from link** and enter the article URL. [View screenshot](https://ucarecdn.com/b456d873-861c-49df-bfdc-66826d80abf7/23NewsLink.png)
 
-### Account Deletion
+### Can I remove the news source?
 
-- Direct access: https://makereels.ai/account/settings#advanced
-- Options: Delete project OR Delete all data (not receoverable)
-- 3-day deletion period to avoid error deletion, after that permanantly delete.
-- Only user can and is responsible to perform this action, our team do not have access to this. 
+MakeReels keeps the source attribution on news reels. Removing your logo or upgrading for watermark-free exports does not remove this attribution.
 
-## Support & Resources
+### How do I turn a blog post into a reel?
 
-### Customer Support
+On the homepage, select the blog URL card, paste the link and click **Create Reel**. [View screenshot](https://ucarecdn.com/5941d12c-d9c2-4996-a9f5-9874ee55b3e4/24BlogReel.png)
 
-- Live chat support:
-- Email: support@makereels.ai
+## Auto-Pilot workflows
 
-### Affiliate Program
+### How do I automate reel creation and publishing?
 
-- 10% commission on paid signups
-- Payments made once $100 in commissions accumulated
-- Signup: https://makereels.getrewardful.com/signup
+Open **Menu → Automations → Create Automation**. Configure the content and schedule, choose your publishing mode and select **Make Live**. Auto-Pilot generates reels on schedule without a new prompt each time. [View screenshot](https://ucarecdn.com/99eda07c-33ff-4196-80e0-f95a9acd5b43/25CreateAutomation.png)
 
-### Related Tools
+### How do I approve automated reels before they go live?
 
-- **ddevi.com:** Monitor keywords in Facebook groups,
+Choose **Manual Publish** when creating or editing the automation. Review pending reels in **Menu → My Reels**. Choose **Auto Publishing** to publish automatically. [View screenshot](https://ucarecdn.com/8bd37e12-494b-46ee-9801-d122c13abcda/27AutomationType.png)
+
+### Why is my automation not posting?
+
+Open **Menu → Automations** and check **Make Live**. If the workflow uses **Manual Publish**, check **My Reels** for pending approvals. Verify your account in **Menu → Connections** and check your monthly Auto-Pilot allowance. [View screenshot](https://ucarecdn.com/63de1a37-82b1-4cd6-9569-1ac2e48042f4/26PublishAutomation.png)
+
+### How many automations can I create?
+
+Free has no workflows. Creator includes 1 workflow. Automated Reels includes 7 workflows with up to 30 automated reels per month in total. Pro includes 20 workflows with up to 80 automated reels per month in total.
+
+## Social accounts and publishing
+
+### Which platforms can I publish to?
+
+MakeReels supports Instagram, TikTok, YouTube Shorts and LinkedIn. Direct Facebook Page publishing is unavailable. Creator supports two platforms. Automated Reels and Pro support multi-platform publishing. You can review drafts, publish immediately or schedule posts.
+
+### How do I connect or remove a social account?
+
+Open **Menu → Connections** and select the platform to add or remove an account. Each project supports one account per platform. Use another project for a second account on the same platform. [View screenshot](https://ucarecdn.com/7a6d698a-37a2-4793-b31d-16095865183d/29ConnectSocialMedia.png)
+
+### Why won’t Instagram connect?
+
+For the Facebook login flow, set up your Facebook Business account, link Instagram to the Facebook business Page and sign in through Facebook under **Menu → Connections**. [Watch the Instagram setup guide](https://youtu.be/N7RSEgJNlb4?si=5ZpURMdxVfurR-Ec)
+
+## Projects, collaborators and account settings
+
+### Where are my saved drafts and scheduled reels?
+
+Open **Menu → My Reels**. Look under **Saved Reels** for drafts. My Reels also lists scheduled and published reels and those awaiting approval. Check the selected project if a reel is missing. [View screenshot](https://ucarecdn.com/84d9658f-2ecd-4b95-9d11-dc92e72eee78/28SeeYourReels.png)
+
+### Can I manage multiple businesses?
+
+Use a separate project for each business. Additional businesses require additional licenses. Use the selector at the top left to switch projects.
+
+### How do I add collaborators or accept an invitation?
+
+Open **Menu → Billing & Settings** to invite or remove collaborators or accept an invitation. Automated Reels includes one collaborator and Pro includes two. Team members can help create, edit and publish reels. [View screenshot](https://ucarecdn.com/7b669c48-f2a6-457a-aace-2ea304bb720c/31AddCollaborator.png)
+
+### How do I change the website language?
+
+Click the current language at the top right of the homepage. To change a reel’s language, use the language selector below the topic field.
+
+### How do I edit my profile?
+
+Open **Menu → Edit Profile** at the top right. [View screenshot](https://ucarecdn.com/9cc72eb0-05e7-4bb6-8843-483187d66bb8/04MenuAccess.png)
+
+### How do I log out?
+
+Open **Menu → Logout** at the top right. [View screenshot](https://ucarecdn.com/9cc72eb0-05e7-4bb6-8843-483187d66bb8/04MenuAccess.png)
+
+### How do I delete a project or all my account data?
+
+Open [advanced account settings](https://makereels.ai/account/settings#advanced). Choose **Delete project** for one project or **Delete all data** for the entire account. Only you can initiate deletion. After the three-day deletion period, removal is permanent. To stop subscription charges, use **Menu → Billing & Settings**.
+
+## Technical help and resources
+
+### Can I use MakeReels on mobile?
+
+Use a modern browser and stable internet connection or install the [Lite App](https://makereels.ai/en/mobile-install). Some editing features work better on desktop. Chrome is recommended.
+
+### Why does my download fail or look different on my phone?
+
+Sign in first. Free exports render on your device, so older mobile browsers and hardware may struggle. Try a computer with an updated browser and stable connection. Paid plans render on the server.
+
+### Why is Arabic text misaligned?
+
+Arabic alignment can be inconsistent. Check **Styles → Text position and alignment** and preview the result. Contact support if the issue persists.
+
+### How often should I post reels?
+
+A suggested starting schedule is 5–7 reels weekly. Mix tips, statistics, humor and industry news. Try an occasional face reel, share to stories and respond to comments.
+
+### Where can I find MakeReels tutorials?
+
+[YouTube channel](https://www.youtube.com/@ai_marketing_secret)
+
+- Getting started — [English](https://www.youtube.com/watch?v=fRNdTmZ9nV4&t=359s) · [Spanish](https://youtu.be/co8fXzTI6Do) · [Portuguese](https://youtu.be/l3__PL-oJuE)
+- News Reels — [English](https://youtu.be/S40URUEUFog) · [Spanish](https://youtu.be/m4vyEA0A4p4) · [Portuguese](https://youtu.be/xMlPHkiN7xI)
+- Automations — [English](https://youtu.be/ET6xYCjKj-U?si=TYGeHQsi9caDsgxf) · [Spanish](https://youtu.be/1ETzRBO3w6A) · [Portuguese](https://youtu.be/xMlPHkiN7xI)
+
+### How do I contact support?
+
+Use in-app chat or email support@makereels.ai. Automated Reels includes priority human chat Monday–Friday, 8 AM–4 PM New York time. Pro includes chat and phone support, with phone hours of 9 AM–6 PM New York time.
+
+### How do I join the affiliate program?
+
+Open **Menu → Affiliate Program** or [sign up here](https://makereels.getrewardful.com/signup). Earn 10% commission on paid signups. The payout threshold is $100 in accumulated commissions. [View screenshot](https://ucarecdn.com/9cc72eb0-05e7-4bb6-8843-483187d66bb8/04MenuAccess.png)
+
+### Does MakeReels offer a related tool for Facebook group monitoring?
+
+[Devi](https://ddevi.com) is a separate tool for monitoring keywords in Facebook groups.
