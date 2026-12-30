@@ -13,7 +13,6 @@ Devi is a browser extension that finds potential customers in social conversatio
 - **AI Sales & Outreach** — A fully automated commenting agent available to selected customers for an additional monthly fee.
 - **AI Posting** — Create posts and stories, browse content ideas, manage personas and schedule publishing.
 - **Remote Access** — Use your Devi session from another device or share it with someone you trust without sharing passwords.
-- **Settings** — Manage monitoring, account details, alerts and integrations.
 
 ### Where are Leads & Outreach, Schedule Posts and Connect a Device?
 
@@ -40,7 +39,7 @@ Scroll down on **Dashboard** to see your top-performing groups. [View screenshot
 1. Visit https://ddevi.com and create account
 2. Install Chrome extension: https://chromewebstore.google.com/detail/devi/obofmdbkmindkbmdjkfdmehmddjfnhad
 3. Sign in to your social accounts in the same browser and connect them to Devi.
-4. Open **AI Lead Monitoring** and add keywords. Start with 5–8 keywords, mixing single words and two-word phrases.
+4. Open **AI Lead Monitoring** and add keywords. Start with 5–8 keywords, mixing single words and two-word phrases. Do not add Need or looking for as AI detect them automatically under Opportunity. 
 5. Select groups/platforms to monitor.
 6. Allow at least 24 hours for initial results.
 
